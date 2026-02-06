@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigasi & Interaksi</title>
+
+    <style>
+        a:link {
+        color: green;
+        background-color: transparent;
+        text-decoration: none;
+        }
+        a:visited {
+        color: pink;
+        background-color: transparent;
+        text-decoration: none;
+        }
+        a:hover {
+        color: red;
+        background-color: transparent;
+        text-decoration: underline;
+        }
+        a:active {
+        color: yellow;
+        background-color: transparent;
+        text-decoration: underline;
+        }
+        .my-button {
+        background-color: rgb(128, 128, 211);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        }
+        .my-button:hover {
+        background-color: rgb(53, 53, 81);
+        }
+    </style>
+</head>
+<body>
+    <h2 id="apanih" style="text-align: center;">Link</h2>
+
+    <p><b>Tag a</b> mendifinisikan sebuah hyperlink. Hyperlink adalah tautan yang menghubungkan satu halaman web ke halaman lain atau ke sumber daya lain seperti file, gambar, atau email. denagn antributnya <b>href</b> untuk menentukan tujuan tautan.</p>
+
+    <p>link yang di klik akan membuka halaman tujuan yang ditentukan oleh atribut href, tetapi akan membuka pada jendela tab yang sama. untuk membuat link tersebut meembuka tab baru atau sama gunakan atribut <b>target</b> antribut ini menentukan dimana link yang akan di klik di buka.</p>
+
+    <pre>
+nilai dari antribut target;
+    1. _self- Default. Membuka dokumen di jendela/tab yang sama seperti saat diklik.
+    2. _blank- Membuka dokumen di jendela atau tab baru
+    3. _parent- Membuka dokumen di dalam frame induk
+    4. _top- Membuka dokumen dalam tampilan penuh jendela
+    </pre>  
+
+    <p><b>img</b> juga dapat dijadikan sebagai tantuan dengan cara ltakkan tag <b>img</b> di dalam tag <b>a</b></p>
+
+    <a href="Media.html">
+        <img src="picture/Jeonghan.jpg" alt="Jeonghan" style="width:100px;height:100px;"></a>
+
+    <p>Gambar di atas akan menjadi link yang ketika di klik akan membuka halaman Media.html pada jendela tab yang sama. untuk membuatnya membuka pada jendela tab baru tambahkan atribut target dengan nilai _blank pada tag a seperti berikut:</p>
+
+    <a href="Media.html" target="_blank">
+        <img src="picture/Jeonghan.jpg" alt="Jeonghan" style="width:100px;height:100px;"></a>
+
+    <p>Untuk membuat tautan yang bisa membuka email langsung kita peerlu meenambahkan atau mengguankana <b>mailto:</b> di dalam href.</p>
+    <a href="mailto:someone@example.com">Send email</a>
+
+    <p>antribut <b>title</b> digunakan untuk memberikan informasi tambahan tentang tautan. Informasi ini biasanya ditampilkan sebagai tooltip ketika mouse mengarah ke tautan.</p>
+    <a href="mailto:someone@example.com" title="Kirim email ke someone@example.com">Send email</a>
+
+
+    <p>Menggunakan tautan sebagai tombol, perlu menambahkan beberapa kode js yang nanti digunakan untuk menentukan apa yang teerjadiu ketika tombol itu di klik.</p>
+    <button onclick="document.location='Media.html'">yuk belajar jangan malas!!!</button>
+
+    <p>jika ingin menggubah warna tombol atau tulisan tautan bisa menggunakan antribut css, dimana kita bisa membuat pengaturan bagai mana warna yang muncul ketika sudah di klik dan blum.</p>
+
+    <p>dengan menggunakan nilai <b>link</b> warna ketika belum di klik, <b>visited</b> warna ketika sudah diklik, <b>hover</b> warna ketika mouse mengarah ke tautan, dan <b>active</b> warna ketika tautan sedang diklik.</p>
+
+    <p>jika ingin meenggubah warna tombol juga sama menggunakan antribut css dan sesuaikan denagn yang dibutuhkan, seperti pada contoh dibawah saya mnambahkan antribut style denagn meengubah warna latar tombol dan warna text.</p>
+
+    <button onclick="document.location='Media.html'" style="background-color: brown; color: #eeeded; ">yuk belajar jangan malas!!!</button>
+
+    <p>link bookmark digunakan untuk membuat tautan ke bagian tertentu dalam halaman yang sama. Untuk membuat link bookmark, kita perlu memberikan nama unik pada elemen yang ingin dijadikan target dengan menggunakan atribut id.</p>
+
+    <a href="#apanih">Pergi ke bagian atas halaman</a>
+
+    <p>Gunakan id atribut (id=" value ") untuk mendefinisikan bookmark di halaman. Gunakan href atribut (href="#" value ") untuk menautkan ke bookmark.</p><hr>
+
+    <h2 style="text-align: center;">Button</h2>
+
+    <button>tanpa css</button>
+
+    <p>membuat buton deengan css kita perlu membuat class nya dulu di button teersebut agar cssnya bisa di panggil. penggunaan css kita akan gunakan di antara tag head dengan awalan . dan nama clasnya apa, seteelah itu beeri nilai yang sesuai.</p>
+
+    <button class="my-button">dengan css</button>
+
+    <p>css yang saya gunakan adalah background-color yang di gunakan untuk mengubah warna tombal, ada padding untuk memberi jarak antara teks dan tepi tombol, color untuk mengubah warna teks tombol, border untuk mengatur border tombol, border-radius untuk mengatur sudut tombol dan cursor untuk mengatur tampilan kursor saat mouse berada di atas tombol. untuk membedakan warna tombol ketika di kursor di atas tombol dan eengga sayta meenggunakan nilai hover.</p>
+
+    <p>untuk menonaktifkan sebuah tombol tinggal tambahkan nilai disabled pada tag button.</p>
+
+    <p>java script dapat dijalankan ketika mengklik tombol dengan menggunakan event onclick.</p>
+
+    <button onclick="alert('Tombol telah diklik!')">Klik saya!</button>
+
+    <pre>
+ada 3 type tombol dalam HTML:
+1. type="button": Tombol biasa yang tidak memiliki fungsi default.
+2. type="submit": Tombol yang mengirimkan data formulir ke server.
+3. type="reset": Tombol yang mengatur ulang semua elemen formulir ke nilai defaultnya.
+    </pre>
+    <hr>
+
+    <h2 style="text-align: center;">Iframe</h2>
+
+    <p>iframe digunakan untuk menampilkan halaman web lain di dalam halaman web saat ini. iframe memiliki atribut seperti src, width, dan height. pada penggunaan iframe sebaiknya gunakan titlee agar peembaca screen reader dapat membaca konten iframe dengan benar.</p>
+
+    <iframe src="Media.html" height="500" width="700" title="Iframe Example" name="myFrame"></iframe>
+
+    <p>untuk menghilangkan batasan garisnya gunakan antribut style dengan niali boeder:none atau jika ingin samping garisnya berwarna bisa menggunakan nilai border-color: warna yang diinginkan.</p>
+
+    <p>ifram juga bisa digunakan sebagai tautan ke websitee lain, yaitu mengguankan tag a href dengan nilai target dan di iframe nya tambhkan nilai nama denagn nama yang sama yang ada di targt</p>
+
+    <a href="https://id.wikipedia.org/wiki/Yoon_Jeong-han" target="myFrame">yo yo yo semanagt!!!!!</a>
+
+    
+
+</body>
+</html>

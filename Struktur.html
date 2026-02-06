@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Dokumen & Metadata</title>
+
+    <link rel="icon" type="image/x-icon" href="picture/favicon.ico"> 
+    
+    <style>
+        body {background-color: rgb(235, 223, 227);}
+        h2 {color: rgb(2, 137, 174);}
+        p {color: rgb(192, 6, 136);}
+    </style>
+
+    <!--<link rel="stylesheet" href="mystyle.css">-->
+    
+    <script>
+        function myFunction() {
+            document.getElementById("demo").innerHTML = "2028 Nonton Konser Seventeen dan ketemu Yoon Jeonghan!";
+        }
+    </script>
+
+    <!--<base href="http://localhost/PemogramanWeb%ef%bc%bfS4/" target="_blank">-->
+
+</head>
+<body>
+    <h2 style="text-align: center;">The Head Element</h2>
+    
+    <p>Elemen HTML head adalah wadah untuk elemen-elemen berikut: title, style, meta, link, script, dan base.</p>
+
+    <p><b>Title</b> digunakan untuk menentukan judul dokumen HTML yang akan ditampilkan di tab browser.</p>
+
+    <p><b>Style</b> digunakan untuk menambahkan gaya atau tampilan pada elemen HTML.</p>
+
+    <p><b>Link</b> digunakan untuk menghubungkan dokumen HTML dengan file lain dari luar, seperti file CSS. Tag ini paling sering dipakai untuk menghubungkan lembar gaya (stylesheet) eksternal agar tampilan halaman web menjadi rapi dan menarik.</p>
+    
+    <p><b>Meta</b> digunakan untuk memberikan informasi tentang halaman web, seperti jenis karakter, deskripsi halaman, kata kunci, nama penulis, dan pengaturan tampilan. Informasi ini tidak ditampilkan di halaman web, tetapi digunakan oleh browser, mesin pencari, dan layanan web lainnya untuk memahami dan menampilkan halaman dengan benar. Tag meta digunakan di dalam tag head</p>
+    <img src="picture/meta.png" width="500" height="500">
+
+    <p><b>Viewport</b> adalah area yang dapat dilihat pengguna pada sebuah halaman web. Ukurannya bervariasi tergantung perangkat yang digunakan - akan lebih kecil pada ponsel daripada pada layar komputer. untuk mengguanaknanya tag meta harus di gunakan di setiap halaman web agar tampilan halaman web dapat menyesuaikan ukuran layar perangkat pengguna.</p>
+
+    <p><b>width=device-widt</b> hmengatur lebar halaman agar mengikuti lebar layar perangkat (yang akan bervariasi tergantung pada perangkat).</p>
+
+    <p><b>initial-scale=1.0</b> mengatur tingkat zoom awal saat halaman pertama kali dimuat oleh browser.</p>
+
+    <p><b>Script</b> digunakan untuk menuliskan atau menghubungkan kode JavaScript yang berjalan di sisi klien (browser) agar halaman web bisa menjadi interaktif.</p>
+
+    <p id="demo">My Secret</p>
+    <button type="button" onclick="myFunction()">open</button>
+
+    <p><b>Base</b> digunakan untuk menentukan alamat dasar (URL) atau target yang akan digunakan oleh semua link relatif dalam satu halaman web. Tag base harus memiliki atribut href, target, atau keduanya. Dalam satu dokumen HTML, hanya boleh ada satu tag base. <a href="Pertemuan%201/Dasar.html">Dasar HTML</a> </p> <hr>
+
+    <h2 style="text-align: center;">Characters</h2>
+
+    <p><b>Characters</b> adalah simbol atau tanda yang digunakan dalam penulisan teks. Dalam HTML, karakter-karakter ini dapat berupa huruf, angka, simbol, dan spasi. HTML mendukung berbagai set karakter seperti ASCII, Unicode, dan lainnya. Kumpulan karacter ini ditntukan dalam tag meta. Contoh; meta charset="UTF-8" yang berada dalam tag head.</p><hr>
+
+    <h2 style="text-align: center;">Faicon HTML</h2>
+
+    <p><b>Favicon</b> adalah gambar kecil yang ditampilkan di tab browser saat sebuah halaman web dibuka. Favicon biasanya berukuran 16x16 atau 32x32 piksel dan ditempatkan di direktori root website. Untuk menambahkan favicon, perlu dibuat file favicon.ico dan menyimpannya di direktori root website.</p>
+
+    <p>agar favicon muncul pastikan jalur file(path) tidak bntrok atau tidak membinguingkan jalur file. jika ada tag base pastikan tag itu non-aktifkan atau hapus agar favicon bisa muncul dengan benar.</p>
+
+</body>
+</html>

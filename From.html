@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From</title>
+</head>
+<body>
+    <p>Form adalah elemen HTML yang digunakan untuk mengumpulkan data dari pengguna. Form biasanya berisi berbagai jenis input seperti teks, pilihan, tombol, dll.  </p>
+    <p>input adalah elemen dalam form yang digunakan untuk memungkinkan pengguna memasukkan data seperti teks, angka, email, dll.</p>
+
+    <form>
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" value="John"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" value="Doe">
+    </form>
+
+    <p>from di atas menggunakan input dengan tipe text dimana inputan itu hanya menerima teks biasa dan satu baris.</p>
+
+    <p>pada peembuatan from kita mengggunakan tag <b>label</b> yang berfungsi untuk memberikan label atau keterangan pada inputan.</p>
+
+    <form>
+    <input type="radio" id="html" name="fav_language" value="HTML">
+    <label for="html">HTML</label><br>
+    <input type="radio" id="css" name="fav_language" value="CSS">
+    <label for="css">CSS</label><br>
+    <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+    <label for="javascript">JavaScript</label>
+    </form> 
+
+    <p>contoh di atas adalah input dengan tipe radio yang digunakan untuk memilih satu pilihan dari beberapa opsi.</p>
+
+    <form>
+    <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+    <label for="vehicle1"> I have a bike</label><br>
+    <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+    <label for="vehicle2"> I have a car</label><br>
+    <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+    <label for="vehicle3"> I have a boat</label>
+    </form>
+
+    <p>contoh di atas adalah input dengan tipe checkbox yang digunakan untuk memilih beberapa pilihan dari beberapa opsi.</p>
+
+    <form action="/action_page.php">
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" value="John"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" value="Doe"><br><br>
+    <input type="submit" value="Submit">
+    </form>
+
+    <p>
+    pada contoh di atas terdapat atribut action pada tag form yang berfungsi untuk menentukan kemana data dari form akan dikirim saat tombol submit di klik. dalam contoh ini data akan dikirim ke file action_page.php untuk diproses lebih lanjut.
+    </p>
+
+    <img src="picture/from.png" alt="">
+</body>
+</html>

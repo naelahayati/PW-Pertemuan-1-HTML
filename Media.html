@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media & Aset</title>
+</head>
+<body style="background-image: url(picture/eemoji.avif); background-repeat: no-repeat;">
+    <h2 style="text-align: center;">Images</h2>
+
+    <img src="picture/Jeonghan.jpg" alt="">
+
+    <p>
+    <img src="picture/yoon.jpg" alt="yoon" style="float:right;width:42px;height:42px;"> 
+    menggunakan properti CSS <b>float</b> untuk membuat gambar mengambang ke kanan atau ke kiri teks.</p>
+
+    <p>
+    <img src="picture/yoon.jpg" alt="yoon" style="float:left;width:42px;height:42px;">
+    menggunakan properti CSS <b>float</b> untuk membuat gambar mengambang ke kanan atau ke kiri teks  
+    </p><br><br>
+    <hr>
+
+    <h2 style="text-align: center;">Map Image</h2>
+
+    <p><b>Tag map</b> mendefinisikan peta gambar. Peta gambar adalah gambar dengan area yang dapat diklik. Area-area tersebut didefinisikan dengan satu atau lebih area tag.</p>
+
+    <img src="picture/yoon.jpg" alt="Workplace" usemap="#workmap">
+
+    <map name="workmap">
+    <area shape="rect" coords="34,44,270,350" alt="yoon" href="Visual.html">
+    </map>
+
+    <p>penggunaannya sama menggunakan tag img tapi ditambahkan dengan antriobut usemap nilai dari antribut tersebut di awali deengan # diikuti dengan nama map atau peta pada gambar</p>
+
+    <p>kemudian tambahkan tag map yang digunakan untuk membuat peta gambar, dan dihubungkan ke gambar dengan menggunakan name atribut yang dibuat di awal antribut usemap.</p>
+
+    <pre>
+ini adalah nilai dari sebuah area yang dapat di klik (tag area);
+
+    1. rect- mendefinisikan wilayah persegi panjang
+    2. circle- mendefinisikan wilayah melingkar
+    3. poly- mendefinisikan wilayah poligonal
+    4. default- mendefinisikan seluruh wilayah
+
+setelah menentukan bentuk area, gunakan atribut coords untuk menentukan koordinat untuk area tersebut.
+    </pre>
+
+    <hr>
+    <h2 style="text-align: center;">Bacground images</h2>
+
+    <p style="background-image: url(picture/biru.jpg);"> 
+    Aku berdiri di tengah gempuran takdir yang tak pernah kupesan.
+    Langkahku dulu penuh semangat, yakin hari esok akan ramah.
+    Namun satu per satu cobaan datang, meruntuhkan cahaya yang kubawa.
+    Semangatku retak, jatuh diam tanpa suara.
+    Aku mencoba tetap bertahan, meski hati terasa asing bagi harapan sendiri.
+    Di antara lelah dan tanya yang tak terjawab, aku menatap langit kosong.
+    Dan untuk pertama kalinya, aku bertanya pelan—apa aku memang tidak bisa bahagia.</p>
+
+    <p>background pada text digunakan dengan antribut css yaitu background-image dan style. penggunaan elemnt ini juga bisa di simpan di antara tag head, body dan lainnya</p>
+
+    <p>pada Bacground <b>latar belakang website</b> jika ingin gambarnya tidak berulang maka gunakan antribut css <b>background-repeat: no-repeat.</b></p>
+    
+    <p>jika ingin background menutupi seluruih halaman maka gunakan antribut css <b>background-size: cover, pada bagian ini kita juga bisa mengubah cover dngan ukuran yang kita mau sendiri contoh 60% 60% dan seterusnya.</b> dan untuk meemastikan seluruh halam tertutup gunakan <b>background-attachment: fixed;</b></p><hr>
+
+    <h2 style="text-align: center;">Elemen Gambar</h2>
+
+    <p><b>elemnt picture</b> digunakan untuk menampilkan gambar yang berbeeda dengan berbagai ukuran berdasarkan kondisi layar atau perangkat.</p>
+
+    <p>Elemen tersebut <b>picture</b> berisi satu atau lebih <b>source</b> elemen, yang masing-masing merujuk ke gambar yang berbeda melalui srcset atributnya. Dengan cara ini, browser dapat memilih gambar yang paling sesuai dengan tampilan dan/atau perangkat saat ini. Setiap <b>source</b> elemen memiliki <b>media</b>atribut yang menentukan kapan gambar tersebut paling sesuai.</p>
+
+    <p>gunakan tag <b>img</b> sebagai fallback jika tidak ada <b>source</b> yang cocok.</p>
+
+    <picture>
+        <source media="(max-width: 600px)" srcset="picture/yoon.jpg">
+        <source media="(max-width: 1200px)" srcset="picture/Jeonghan.jpg">
+        <img src="picture/omg.jpg" alt="Default Image">
+    </picture>
+    <hr>
+
+    <h2 style="text-align: center;">File Path</h2>
+
+    <p>File path digunakan untuk menunjukkan lokasi file dalam sistem file. File path dapat berupa absolute path (path lengkap) atau relative path (path relatif terhadap direktori saat ini).</p>
+
+    <p>Jalur file relatif menunjuk ke file relatif terhadap halaman saat ini.</p>
+    <img src="picture/path relatif.png" alt="">
+
+    <p>sementara path absolute adalah path yang menunjukkan lokasi file secara lengkap dari root direktori sistem file atau yang bisa di sebut dngan url sebuah gambarnya.</p>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasar & Pengenalan HTML</title>
+</head>
+<body>
+    <h2 style="text-align: center;">Pengenalan HTML</h2>
+
+    <p>Html adalah bahasa markup standar untuk halaman web, artinya digunakan sebagai kerangka untuk membuat sebuah struktur dan tampilan pada sebuah website.</p>
+
+    <p>HTML adalah singkatan dari Hyper Text Markup Language. Ia terdiri dari serangkaian elemen yang digunakan untuk mendefinisikan struktur dan tampilan konten di halaman web. Element HTML memberi tahu browser bagaimana menampilkan konten.</p>
+
+    <p>Pada sebuah pemograman sederhana, terdapat beberapa aplikasi yang digunakan untuk membuat dan mengedit halaman web, seperti Notepad, Visual Studio Code, atau Adobe Dreamweaver, mereka disebut text editor. Siapkan juga Web server seperti XAMPP atau WAMP untuk menjalankan halaman web secara lokal, web browser juga diperlukan untuk melihat hasil dari halaman web yang telah dibuat, lalu composer dan github.</p><hr>
+
+    <h2 style="text-align: center;">Basic HTML</h2>
+
+    <p>Semua dokumen HTML harus diawali dengan deklarasi tipe dokumen yaitu !DOCTYPE html. Dokumen HTML itu sendiri dimulai dengan html dan diakhiri dengan /html. Bagian yang terlihat dari dokumen HTML berada di antara struktur body.</p>
+
+    <p>Element HTML adalah semua yang ada di dalam tag pembuka hingga tertutup.</p>
+    
+    <p>Antribut HTML memberikan informasi tambahan tentang elemen HTML. Semua elemen HTML dapat memiliki atribut. Atribut selalu ditentukan dalam tag pembuka. Atribut biasanya berupa pasangan nama/nilai seperti: nama="nilai"</p>
+    
+    <p><b>Antribut Href</b> tag tersebut mendefinisikan sebuah hyperlink. href-<b>a</b>-tribut tersebut menentukan URL halaman yang dituju oleh tautan tersebut <a href="https://youtu.be/n9ta1Pgeu80?si=z1V3hsO-797_53cq">Beautiful Music</a>.</p>
+
+    <p><b>Antribut Src</b> tag ini <b>img</b> digunakan untuk menyematkan gambar di halaman HTML.</p>
+
+    <p>Gambar di bawah menggunakan URL Relatif. Jika tanpa garis miring (src="img_girl.jpg"), maka gambar berada di folder yang sama dengan file HTML. Jika dimulai dengan garis miring (src="/images/img_girl.jpg"), maka gambar berada di folder images yang terletak di folder utama (root) website tersebut.</p>
+    <img src="picture/Jeonghan.jpg" alt="Jeonghan">
+
+    <p>Gambar dibawah ini menggunakan URL Absolut yaitu tautan ke gambar eksternal yang dihosting di situs web lain.</p>
+    <img src="https://akcdn.detik.net.id/visual/2024/09/12/jeonghan-seventeen-1_11.jpeg?w=720&q=90" alt="">
+
+    <p><b>Width and Height Attributes</b> tag yang digunakan untuk menentukan lebar dan tinggi gambar. Contoh:</p>
+    <img src="picture/Jeonghan.jpg" width="300" height="300">
+
+    <p><b>Atribut alt</b> digunakan untuk memberikan deskripsi alternatif pada gambar jika gambar tidak dapat ditampilkan. Contoh: <img src="picture/Jeongha.jpg" alt="Yoon Jeonghan"></p>
+
+    <p><b>style Attribute</b> digunakan untuk menambahkan gaya atau tampilan pada elemen HTML.</p>
+    <p style="color:rgb(67, 162, 194); text-align: center;">"Karena Jeonghan, aku paham bahwa untuk menjadi pemenang, aku harus punya mental sekuat baja namun hati seluas samudra"</p>
+
+    <p><b>Atribut lang</b> digunakan untuk menentukan bahasa dari elemen HTML. Contoh: span lang="en" - This text is in English.</p>
+
+    <p><b>Title Attribute</b> digunakan untuk menambahkan informasi tambahan pada elemen HTML. Nilai atribut `title` akan ditampilkan sebagai tooltip saat kursor diarahkan ke elemen yang diberi 'title'.</p>
+
+    <p title="Bobei">Yoon Jeonghan</p>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data & Daftar</title>
+
+    <style>
+        table, th, td {
+        border-collapse: collapse;
+        border: 1px solid black;}
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">Tabel</h2>
+    
+    <p>tabel pada html diawali dengan tag <b>table</b> di dalam tag itu teerdapat tag <b>tr</b> yang mendefinisikan baris tabel, dan tag <b>td</b> yang mendefinisikan sel dalam tabel. tag <b>th</b> digunakan untuk mendefinisikan sel header tabel.</p>
+
+    <table>
+        <tr>
+            <th>Nama</th>
+            <th>yes or no</th>
+        </tr>
+        <tr>
+            <td>Jeonghan</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>Naela</td>
+            <td>No</td>
+        </tr>
+    </table>
+
+    <p>untuk meenampilkan garis nya gunakan style border pada table, th, dan td, untuk menghilangkan garis ganda pada tabel gunakan style border-collapse: collapse; pada table.</p>
+
+    <p>ini adalah beberapa nilai tabel yang bisa digunakan:</p>
+    <pre>
+    1. border-radius : untuk mengatur lengkungan sudut tabel.
+    2. border-color : untuk mengatur warna garis tabel.
+    3. border-style : untuk mengatur gaya garis tabel (solid, dashed, dotted, dll).
+    4. border-width : untuk mengatur ketebalan garis tabel.
+    5. padding : untuk mengatur jarak antara isi sel dan garis tabel.
+    6. text-align : untuk mengatur perataan teks dalam sel tabel (left, center, right).
+    7. background-color : untuk mengatur warna latar belakang sel tabel.
+    8. width : untuk mengatur lebar tabel atau sel tabel.
+    9. height : untuk mengatur tinggi tabel atau sel tabel.
+    10. caption-side : untuk mengatur posisi caption tabel (top atau bottom).
+    11. empty-cells : untuk mengatur tampilan sel kosong dalam tabel (show atau hide).
+    </pre>
+
+    <p>jika ingin membuat sel mmbntang di beberapa kolom kita bisa mnggunakan atribut <b>colspan</b> pada tag <b>td</b> dan berikan nilai berapa kolom yang di kuasai.</p>
+
+    <table>
+    <tr>
+        <th colspan="2">Name</th>
+        <th>Age</th>
+    </tr>
+    <tr>
+        <td>yoon jeonghan</td>
+        <td>jousha hong</td>
+        <td>30</td>
+    </tr>
+    </table>
+
+    <p>beerbalik dari colspan antribut <b>rowspan</b>, digunakan untuk membuat sel yang memanjang ke bawah (menyusun baris).</p>
+
+    <table style="width:100%">
+    <tr>
+        <th>Name</th>
+        <td>diriku naeela</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Phone</th>
+        <td>ada weh</td>
+    </tr>
+    <tr>
+        <td>kepooo</td>
+    </tr>
+    </table>
+
+    <p>jika ingin mmbuat tabel dengan warna latarbelakang yang berbeda pada baris yang berbeda, kita bisa menggunakan CSS dengan selector;</p>
+
+    <p>
+    1. garis garis zebra : dimana warnanya terdapat perbedaan pada baris genap dan ganjil. untuk menmbuat ini kita bisa menggunakan selector <b>:nth-child(even) dan :nth-child(odd)</b>. selertor tersebut di simpan di dalam tag <b>tr</b>, dan hanya mengguanakan satu seleector
+    </p>
+    <p>2. garis garis zebra vertikal; dimana warnanya hanya di satu sisi saja yaitu hanya pada setiap kolom ke dua bukan setiap baris kedua. peenggunaannya menggunakan selector <b>:nth-child(even)</b> 2 kali yang disimpan di dalam tag <b>td</b> dan <b>th</b>.</p>
+    <p>Jika ingin menggabungkan Garis-Garis Zebra Vertikal dan Horizontal ;leetakkan selctor di <b>th, tr dan td</b></p>
+
+    <p><b>border-bottom</b> digunakan untuk mengatur garis bawah pada elemen tertentu.</p>
+
+    <p>group kolom tabel dapat dibuat dengan menggunakan tag <b>colgroup</b> dan <b>col</b>. tag <b>colgroup</b> digunakan untuk mengelompokkan kolom, dan tag <b>col</b> digunakan untuk mengatur properti setiap kolom dalam grup tersebut.</p> <hr>
+
+    <h2 style="text-align: center;">List</h2>
+
+    <p>list terbagi menjadi 3 jenis:</p>
+
+    <p>pertama adalah list tidak berurutan (unordered list) yang menggunakan tag <b>ul</b> dan setiap isi dari list menggunakan tag <b>li</b>.</p>
+    <ul>
+        <li>Blue</li>
+        <li>To You</li>
+    </ul>
+
+    <p>kedua adalah list berurutan (ordered list) yang menggunakan tag <b>ol</b>.</p>
+
+    <ol>
+        <li>Us, Again</li>
+        <li>Missing You</li>
+    </ol>
+
+    <p>ketiga adalah list deskripsi (description list) yang menggunakan tag <b>dl</b> yang mndifinisikan daftar deskripsi, <b>dt</b> mendefinisikan judul deskripsi, dan <b>dd</b> mendefinisikan deskripsi dari judul tersebut.</p>
+    <dl>
+        <dt>Jeonghan</dt>
+        <dd>Member Seventeen</dd>
+        <dt>Joshua</dt>
+        <dd>Member Seventeen</dd>
+    </dl>
+
+
+</body>
+</html>
